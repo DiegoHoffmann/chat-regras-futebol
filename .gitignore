@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+venv-langchain/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.vscode/
+.DS_Store
+
+# Secrets
+.env
+*.key
+
+# Chroma database
+*chroma_regras_futebol/
